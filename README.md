@@ -39,4 +39,4 @@ It provides real-time information about players, vehicles and distances, as well
 This tool is intended for educational and research purposes only.  
 Using it in online multiplayer games may violate the game's terms of service and result in bans.  
 The author is not responsible for any consequences arising from the use of this software.
-          
+           
